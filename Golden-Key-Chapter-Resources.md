@@ -4,3 +4,4 @@ This page hosts resources to help run a Golden Key chapter. For example, it incl
 
 * [Annual General Meeting (AGM) Agenda Template](https://github.com/bj16xq/GoldenKey/blob/main/GK%20AGM%20Agenda%20Package%20Template%20v1.1.docx)
 * [Executive Meeting Agenda Template](https://github.com/bj16xq/GoldenKey/blob/main/GK%20Executive%20Meeting%20Agenda%20Template%20v1.1.docx)
+* [Research Participation Circulation Initiative Plan](https://github.com/bj16xq/GoldenKey/blob/main/GK%20Research%20Participation%20Circulation%20Initiative%20Plan%20v1.0.docx)

@@ -1,13 +1,17 @@
 **Welcome to the Honour Society OCP Wiki page!**
 
 ## About
-**What?** This repository features open content resources (e.g., templates and guides) for honour societies (e.g., the Golden Key International Honour Society).
+**What does this repository feature?** \
+Reusable resources (a.k.a. "open content") such as templates and guides for honour societies (e.g., the Golden Key International Honour Society).
 
-**Who?** The intended users are student leaders within these societies, but the tools may be useful to the general public.
+**Who are the intended users?** \
+Student leaders within these societies (but the tools may be useful to the general public).
 
-**Why?** The purpose of using these resources are to make it easier to plan and execute honour society activities and initiatives. Users of these resources may also make their own adjustments that can be openly shared, which enables a cycle of constant improvement that benefits others.
+**Why are these resources shared?** \
+The purpose is to support planning and executing honour society activities and initiatives. Users of these resources may also make their own adjustments that can be openly shared, which enables a cycle of constant improvement that benefits others.
 
-**How?** Resources on this repository are openly accessible. Previews are available to showcase the resource content without needing to download a file. If users make edits or improvements of the resource, it is expected that they be openly shared in a similar manner (see details below).
+**How can the resources be used?** \
+Resources on this repository are openly accessible. Previews are available to showcase the resource content without needing to download a file. If users make edits or improvements of the resource, it is expected that they be openly shared in a similar manner (see details below).
 
 ## Overview of Honour Society OCP Engagement Process
 
